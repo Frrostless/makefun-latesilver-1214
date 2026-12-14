@@ -2,10 +2,10 @@
 
 import os
 
-# Version 1 (champion): the one-minute ladder.
+# Version 2: minutes measured in outfits.
 LINE = (
-    "I was ready at 8:40, then my neighbor said 'quick question' and "
-    "asked me to hold her ladder 'for one minute.' It was not one minute."
+    "My wife said 'five more minutes' at 7:10; at 7:40 I learned "
+    "those minutes are measured in outfits."
 )
 
 
