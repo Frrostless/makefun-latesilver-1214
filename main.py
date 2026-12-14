@@ -2,10 +2,10 @@
 
 import os
 
-# Version 4: the sign is older than the building.
+# Version 1 (champion): the one-minute ladder.
 LINE = (
-    "The sign said 'back in 5 minutes,' so I waited to return the "
-    "form; the sign is older than the building."
+    "I was ready at 8:40, then my neighbor said 'quick question' and "
+    "asked me to hold her ladder 'for one minute.' It was not one minute."
 )
 
 
