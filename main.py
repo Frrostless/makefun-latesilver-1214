@@ -2,10 +2,10 @@
 
 import os
 
-# Version 3: believed 'no rush'.
+# Version 4: the sign is older than the building.
 LINE = (
-    "My boss said 'no rush' on Friday, and I believed him in a way "
-    "that has now been documented."
+    "The sign said 'back in 5 minutes,' so I waited to return the "
+    "form; the sign is older than the building."
 )
 
 
