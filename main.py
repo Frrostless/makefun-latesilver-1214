@@ -2,10 +2,10 @@
 
 import os
 
-# Version 2: minutes measured in outfits.
+# Version 3: believed 'no rush'.
 LINE = (
-    "My wife said 'five more minutes' at 7:10; at 7:40 I learned "
-    "those minutes are measured in outfits."
+    "My boss said 'no rush' on Friday, and I believed him in a way "
+    "that has now been documented."
 )
 
 
